@@ -17,7 +17,7 @@ public class TextParticleRenderer {
     public void render(String text, Quaternionfc cameraRotation, float x, float y, float z, float u, float v, int color, SubmitNodeCollector queue, int light) {
         PoseStack matrices = new PoseStack();
         matrices.translate(x, y, z);
-        matrices.mulPose(cameraRotation);
+        matrices.rotate(cameraRotation);
         matrices.scale(0.025f, -0.025f, 0.025f);
         matrices.translate(-this.client.font.width(text), -3, 0);
 

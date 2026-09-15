@@ -3,7 +3,6 @@ package net.kairost.torohealth.client.util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.CrossbowItem;
 import net.minecraft.world.item.EndCrystalItem;
@@ -15,6 +14,8 @@ import net.minecraft.world.item.TridentItem;
 import net.minecraft.world.item.WindChargeItem;
 import net.kairost.torohealth.ToroHealth;
 import net.kairost.torohealth.config.ModConfig;
+
+
 
 public class HoldingWeaponUpdater {
     public static void update() {
@@ -31,8 +32,7 @@ public class HoldingWeaponUpdater {
 
     private static boolean isWeapon(ItemStack itemStack) {
         Item item = itemStack.getItem();
-        return item instanceof AxeItem
-            || item instanceof BowItem
+        return item instanceof BowItem
             || item instanceof CrossbowItem
             || item instanceof ThrowablePotionItem
             || item instanceof TridentItem
