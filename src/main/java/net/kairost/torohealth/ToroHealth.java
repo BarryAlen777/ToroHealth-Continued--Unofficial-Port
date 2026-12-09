@@ -72,9 +72,9 @@ public class ToroHealth implements ClientModInitializer {
         });
 
         //hud
-        HudElementRegistry.attachElementAfter(VanillaHudElements.MISC_OVERLAYS, Identifier.fromNamespaceAndPath("kairost", "torohealth_hud_overlay"), (context, tickCounter) -> {
+        HudElementRegistry.attachElementAfter(VanillaHudElements.MISC_OVERLAYS, Identifier.fromNamespaceAndPath("kairost", "torohealth_hud_overlay"), context -> {
             if (config.enabled && config.hudOptions.showHUD) {
-                toroHealthHud.render(context, tickCounter);
+                toroHealthHud.render(context, context.deltaTracker());
             }
             }
         );

@@ -7,7 +7,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.renderer.entity.EntityRenderDispatcher;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.state.EntityRenderState;
@@ -242,7 +242,7 @@ public class ToroHealthHud {
         int y = this.at_top ? 0 : -h;
         int u = light_style ? 0 : 42;
         int v = (this.at_top ? 0 : 42) + (this.at_left ? 0 : 84);
-        context.blit(RenderPipelines.GUI_TEXTURED, TOROHEALTH_FRAME_TEXTURE, x, y, u, v, w, h, 256, 256);
+        context.blit(GuiPipeline.TEXTURED, TOROHEALTH_FRAME_TEXTURE, x, y, u, v, w, h, 256, 256);
     }
 
 
@@ -262,7 +262,7 @@ public class ToroHealthHud {
 
         // health
         int healthMax = Mth.ceil(this.entity.getMaxHealth());
-        int healthCurrent = Mth.clamp(
+        int healthCurrent = Math.clamp(
             Mth.ceil(this.entity.getHealth()),
             0,
             healthMax
@@ -306,12 +306,12 @@ public class ToroHealthHud {
     }
 
     private void renderHeartIcon(GuiGraphicsExtractor context, int x, int y) {
-        context.blitSprite(RenderPipelines.GUI_TEXTURED, CONTAINER, x, y, 9, 9);
-        context.blitSprite(RenderPipelines.GUI_TEXTURED, FULL, x, y, 9, 9);
+        context.blitSprite(GuiPipeline.TEXTURED, CONTAINER, x, y, 9, 9);
+        context.blitSprite(GuiPipeline.TEXTURED, FULL, x, y, 9, 9);
     }
 
     private void renderArmorIcon(GuiGraphicsExtractor context, int x, int y) {
-        context.blitSprite(RenderPipelines.GUI_TEXTURED, ARMOR_FULL, x, y, 9, 9);
+        context.blitSprite(GuiPipeline.TEXTURED, ARMOR_FULL, x, y, 9, 9);
     }
 
     private void renderHealthChangeText(GuiGraphicsExtractor context, LivingEntity entity, int x, int y) {
@@ -361,7 +361,7 @@ public class ToroHealthHud {
     private void renderBar(GuiGraphicsExtractor context, int x, int y, int width, int color) {
         int color_argb = color | 0xFF000000;
         int shift = this.at_left ? 0 : (130 - width);
-        context.blit(RenderPipelines.GUI_TEXTURED, TOROHEALTH_BARS_TEXTURE, x + shift, y, shift, 6 * 2 * 5 + 5, width, 5, 256, 256, color_argb);
+        context.blit(GuiPipeline.TEXTURED, TOROHEALTH_BARS_TEXTURE, x + shift, y, shift, 6 * 2 * 5 + 5, width, 5, 256, 256, color_argb);
     }
 
     //modified from vanilla InventoryScreen.drawEntity

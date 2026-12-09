@@ -6,6 +6,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.CrossbowItem;
 import net.minecraft.world.item.EndCrystalItem;
+import net.minecraft.world.item.IceBallItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.MaceItem;
@@ -39,6 +40,7 @@ public class HoldingWeaponUpdater {
             || item instanceof EndCrystalItem
             || item instanceof MaceItem
             || item instanceof WindChargeItem
+            || item instanceof IceBallItem
             || itemStack.is(ItemTags.SWORDS)
             || itemStack.is(ItemTags.SPEARS)
             || itemStack.is(ItemTags.WEAPON_ENCHANTABLE)
