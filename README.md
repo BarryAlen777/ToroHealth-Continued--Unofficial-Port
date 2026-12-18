@@ -12,5 +12,8 @@ ToroHealth-Continued- Unofficial Port is an unofficial port /derivative work bas
 
 **Supported versions:** 1.20.1 (Forge only).
 
+This is an unofficial port.
+All original copyrights belong to the original authors.
+The original author is not responsible for this port.
 
 ![Screenshot](images/allShown.png)
