@@ -2,7 +2,7 @@
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat)](LICENSE)
 
-ToroHealth-Continued- Unofficial Port is a Unofficial fork of [ToroHealth Damage Indicators Continued](https://github.com/wbc3467-spec/ToroHealth-Continued), providing in-world health bars and damage indicators for entities, updated for modern Minecraft versions. This project improved visual quality, configurability, performance etc. while keeping the functionality of the original project.
+ToroHealth-Continued- Unofficial Port is an unofficial port /derivative work based on  [ToroHealth Damage Indicators Continued](https://github.com/wbc3467-spec/ToroHealth-Continued), providing in-world health bars and damage indicators for entities, updated for modern Minecraft versions. This project improved visual quality, configurability, performance etc. while keeping the functionality of the original project.
 
 ### Functionalities
 
