@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/BarryAlen777/ToroHealth-Continued--Unofficial-Port"
+logoFile="assets/torohealth/icon.png"
+authors="ToroCraft, wbc3467-spec and contributors"
+displayTest="IGNORE_ALL_VERSION"
+description='''ToroHealth Continued 的非官方客户端移植：目标面板、头顶血条和伤害／治疗浮字。'''
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,48)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="CLIENT"
